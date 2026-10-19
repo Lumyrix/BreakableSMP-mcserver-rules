@@ -40,6 +40,7 @@
 * **Regeneration Potions** are allowed.
 * **Fire Resistance** is allowed.
 * **Weaving** is allowed.
+* **Invisibility** is allowed
 * **No** Other Pots Outside of this list is allowed
 
 ### ❌ Prohibited PvP related stuff

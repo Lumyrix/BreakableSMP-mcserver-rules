@@ -20,9 +20,10 @@
 * **Every base must be posted in #bases with its coordinates.**
 * Do not steal **materials** from Auto Brewers.
 * NO SCRIPTING VIDEOS OR STAGING CERTAIN PARTS OF YOUR VIDEO IN THE SMP(all videos recorded in the smp MUST be unscripted) (recreating what happened if you didnt record or lost your recording is fine.)
-* **Only the Owner and Administrators may use @everyone or ping entire groups.**
 * You cannot use an Ender Chest in combat
   --This includes opening an Ender Chest even for 1s during a fight.
+* Please avoid having a bad mic or echo's since it can make someone's video worse
+* in case of having echo's on your microfone please use push to talk ALWAYS. 
 
 ## ⚔️ PvP
 

@@ -6,6 +6,7 @@
 ## 🧠 General
 
 * **No loopholing.**
+* **If you are Whitelisted Only speak about the SMP in the Whitelisted chat**
 * Please put your team on #team on the discord server
 * No cheats or unfair advantages (**X-Ray, Freecam, bug-finding mods, client rain, health indicators, etc.**).
 * No bug abuse.

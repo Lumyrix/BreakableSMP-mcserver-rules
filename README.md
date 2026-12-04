@@ -81,7 +81,7 @@
 * No Ender Pearls inside the Restock Shulker.
 * **1 Totem of Undying maximum inside the Restock Shulker.**
 * **2 Totems of Undying maximum in your inventory.**
-* **4 stacks of XP maximum per kit.**
+* **4 stacks of XP maximum per person.**
 * XP may be split between your inventory and your **Restock Shulker** however you want, as long as the total does not exceed **3 stacks**.
 * **There is no limit on Water Buckets.** You may carry as many Water Buckets as you want in both your inventory and your **Restock Shulker**.
 

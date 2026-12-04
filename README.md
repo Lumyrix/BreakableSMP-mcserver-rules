@@ -96,6 +96,7 @@
 * **3 players maximum** per team.
 * **1 alliance maximum** per team.
 * All IOUs **must** be honored.
+* Only 2 OP Players per team
 
 ## 🏠 Bases, Raiding & Activity
 

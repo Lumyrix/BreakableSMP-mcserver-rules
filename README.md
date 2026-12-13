@@ -133,6 +133,7 @@
 * In case of wanting to make an video that breaks the rules please open a ticket before to warn staff members.
 * Do everything for **content**, but use common sense.
 * Do not ruin another player's ability to create content.
+* Stasis can only be used in exploring scenarios, to prevent dying naturally, NOT in fights
 * Other players may watch your **uploaded videos** from the SMP.
 * **Streams from the current season may only be watched with the streamer's explicit permission.**
 * **Streams from previous seasons may be watched without permission.**

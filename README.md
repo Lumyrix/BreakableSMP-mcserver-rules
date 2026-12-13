@@ -19,7 +19,7 @@
 * No "living" at your stash.
 * No sky basing.
 * No flooding the server.
-* Do not steal **materials** from Auto Brewers.
+* Do not steal **materials** from Auto Brewers or materials that are clearly set for making potions.
 * Do not steal from bases
 * NO SCRIPTING VIDEOS OR STAGING CERTAIN PARTS OF YOUR VIDEO IN THE SMP(all videos recorded in the smp MUST be unscripted) (recreating what happened if you didnt record or lost your recording is fine.)
 * You cannot use an Ender Chest in combat
